@@ -1,0 +1,399 @@
+.contract-list {
+  padding: 20px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.contract-list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.contract-list-header h2 {
+  margin: 0;
+  color: #333;
+}
+
+/* Filters */
+.contract-filters {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.search-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.search-input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.filter-controls {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.filter-select {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.filter-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.filter-checkbox input[type="checkbox"] {
+  margin: 0;
+}
+
+/* Batch Actions */
+.batch-actions {
+  background: #e3f2fd;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.batch-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+/* Table */
+.contract-table-container {
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.contract-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.contract-table th,
+.contract-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.contract-table th {
+  background: #f8f9fa;
+  font-weight: 600;
+  color: #555;
+}
+
+.contract-table tbody tr:hover {
+  background: #f8f9fa;
+}
+
+/* Contract Row Urgency */
+.contract-row.urgency-critical {
+  background: #ffebee !important;
+  border-left: 4px solid #f44336;
+}
+
+.contract-row.urgency-high {
+  background: #fff3e0 !important;
+  border-left: 4px solid #ff9800;
+}
+
+.contract-row.urgency-medium {
+  background: #f3e5f5 !important;
+  border-left: 4px solid #9c27b0;
+}
+
+/* Contract Number Link */
+.contract-number-link {
+  background: none;
+  border: none;
+  color: #1976d2;
+  text-decoration: underline;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.contract-number-link:hover {
+  color: #1565c0;
+}
+
+/* Talent Info */
+.talent-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.talent-name {
+  font-weight: 500;
+  color: #333;
+}
+
+.talent-email {
+  font-size: 12px;
+  color: #666;
+}
+
+/* Talent Type */
+.talent-type {
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.talent-type.individual {
+  background: #e3f2fd;
+  color: #1976d2;
+}
+
+.talent-type.group {
+  background: #f3e5f5;
+  color: #7b1fa2;
+}
+
+/* Remaining Days */
+.remaining-days {
+  font-weight: 500;
+}
+
+.remaining-days.urgency-critical {
+  color: #f44336;
+}
+
+.remaining-days.urgency-high {
+  color: #ff9800;
+}
+
+.remaining-days.urgency-medium {
+  color: #9c27b0;
+}
+
+/* Status Badges */
+.status-badge {
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.status-active {
+  background: #e8f5e8;
+  color: #2e7d32;
+}
+
+.status-expired {
+  background: #ffebee;
+  color: #c62828;
+}
+
+.status-renewed {
+  background: #e3f2fd;
+  color: #1565c0;
+}
+
+.status-terminated {
+  background: #fafafa;
+  color: #616161;
+}
+
+.status-default {
+  background: #f5f5f5;
+  color: #757575;
+}
+
+/* Action Buttons */
+.action-buttons {
+  display: flex;
+  gap: 5px;
+}
+
+.btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  display: inline-block;
+  text-align: center;
+  transition: all 0.2s;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.btn-primary {
+  background: #1976d2;
+  color: white;
+}
+
+.btn-primary:hover {
+  background: #1565c0;
+}
+
+.btn-secondary {
+  background: #757575;
+  color: white;
+}
+
+.btn-secondary:hover {
+  background: #616161;
+}
+
+.btn-success {
+  background: #388e3c;
+  color: white;
+}
+
+.btn-success:hover {
+  background: #2e7d32;
+}
+
+.btn-warning {
+  background: #f57c00;
+  color: white;
+}
+
+.btn-warning:hover {
+  background: #ef6c00;
+}
+
+.btn-danger {
+  background: #d32f2f;
+  color: white;
+}
+
+.btn-danger:hover {
+  background: #c62828;
+}
+
+.btn-sm {
+  padding: 4px 8px;
+  font-size: 12px;
+}
+
+/* No Contracts */
+.no-contracts {
+  text-align: center;
+  padding: 40px;
+  color: #666;
+}
+
+.no-contracts p {
+  margin-bottom: 20px;
+  font-size: 16px;
+}
+
+/* Pagination */
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin-top: 20px;
+  padding: 20px;
+}
+
+.pagination-info {
+  color: #666;
+  font-size: 14px;
+}
+
+/* Loading and Error */
+.loading {
+  text-align: center;
+  padding: 40px;
+  font-size: 16px;
+  color: #666;
+}
+
+.error-message {
+  background: #ffebee;
+  color: #c62828;
+  padding: 12px;
+  border-radius: 4px;
+  margin-bottom: 20px;
+  border-left: 4px solid #f44336;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .contract-table-container {
+    overflow-x: auto;
+  }
+  
+  .contract-table {
+    min-width: 1000px;
+  }
+}
+
+@media (max-width: 768px) {
+  .contract-list {
+    padding: 10px;
+  }
+  
+  .contract-list-header {
+    flex-direction: column;
+    gap: 15px;
+    align-items: stretch;
+  }
+  
+  .search-form {
+    flex-direction: column;
+  }
+  
+  .filter-controls {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+  
+  .batch-actions {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .action-buttons {
+    flex-direction: column;
+  }
+  
+  .pagination {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

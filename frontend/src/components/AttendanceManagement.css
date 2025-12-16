@@ -1,0 +1,160 @@
+.attendance-management {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.management-header {
+  text-align: center;
+  margin-bottom: 40px;
+  padding-bottom: 30px;
+  border-bottom: 3px solid #f0f0f0;
+}
+
+.management-header h1 {
+  margin: 0 0 15px 0;
+  color: #333;
+  font-size: 36px;
+  font-weight: 700;
+}
+
+.management-header p {
+  margin: 0;
+  color: #666;
+  font-size: 18px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.tab-navigation {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+  background: #f8f9fa;
+  border-radius: 12px;
+  padding: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.tab-button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px 25px;
+  border: none;
+  background: transparent;
+  color: #666;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  min-width: 180px;
+  justify-content: center;
+}
+
+.tab-button:hover {
+  background: rgba(0, 123, 255, 0.1);
+  color: #007bff;
+}
+
+.tab-button.active {
+  background: #007bff;
+  color: white;
+  box-shadow: 0 2px 8px rgba(0, 123, 255, 0.3);
+}
+
+.tab-icon {
+  font-size: 20px;
+}
+
+.tab-label {
+  font-weight: 600;
+}
+
+.tab-content {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  min-height: 600px;
+}
+
+/* Animation for tab content */
+.tab-content > * {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .attendance-management {
+    padding: 15px;
+  }
+
+  .management-header h1 {
+    font-size: 28px;
+  }
+
+  .management-header p {
+    font-size: 16px;
+  }
+
+  .tab-navigation {
+    flex-direction: column;
+    gap: 8px;
+    padding: 12px;
+  }
+
+  .tab-button {
+    min-width: auto;
+    width: 100%;
+    padding: 12px 20px;
+  }
+
+  .tab-icon {
+    font-size: 18px;
+  }
+
+  .tab-label {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .attendance-management {
+    padding: 10px;
+  }
+
+  .management-header {
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+  }
+
+  .management-header h1 {
+    font-size: 24px;
+  }
+
+  .management-header p {
+    font-size: 14px;
+  }
+
+  .tab-button {
+    padding: 10px 15px;
+    font-size: 14px;
+  }
+
+  .tab-icon {
+    font-size: 16px;
+  }
+}
