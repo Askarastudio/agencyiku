@@ -1,0 +1,404 @@
+.payslip-viewer {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  background: #f5f5f5;
+  min-height: 100vh;
+}
+
+.payslip-actions {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.payslip {
+  background: white;
+  padding: 40px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  font-family: 'Arial', sans-serif;
+  line-height: 1.4;
+}
+
+/* Header */
+.payslip-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 30px;
+  padding-bottom: 20px;
+  border-bottom: 2px solid #333;
+}
+
+.company-info h1 {
+  margin: 0 0 10px 0;
+  color: #333;
+  font-size: 1.5rem;
+}
+
+.company-info p {
+  margin: 2px 0;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.payslip-title {
+  text-align: right;
+}
+
+.payslip-title h2 {
+  margin: 0 0 10px 0;
+  color: #333;
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.payslip-title p {
+  margin: 0;
+  color: #666;
+  font-size: 1rem;
+}
+
+/* Employee Info */
+.employee-info {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+.info-section h3 {
+  margin: 0 0 15px 0;
+  color: #333;
+  font-size: 1.1rem;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 5px;
+}
+
+.info-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.info-table td {
+  padding: 5px 0;
+  vertical-align: top;
+}
+
+.info-table .label {
+  width: 40%;
+  font-weight: 600;
+  color: #333;
+}
+
+.info-table .value {
+  color: #666;
+}
+
+/* Salary Breakdown */
+.salary-breakdown {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+.breakdown-section h3 {
+  margin: 0 0 15px 0;
+  color: #333;
+  font-size: 1.1rem;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 5px;
+}
+
+.breakdown-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.breakdown-table td {
+  padding: 8px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.breakdown-table .component {
+  font-weight: 500;
+  color: #333;
+}
+
+.breakdown-table .amount {
+  text-align: right;
+  font-weight: 600;
+  color: #333;
+}
+
+.breakdown-table .amount.deduction {
+  color: #dc3545;
+}
+
+.breakdown-table .subtotal td {
+  border-top: 2px solid #333;
+  border-bottom: 2px solid #333;
+  padding: 10px 0;
+  font-size: 1.1rem;
+}
+
+/* Adjustments */
+.adjustments-section {
+  margin-bottom: 30px;
+}
+
+.adjustments-section h3 {
+  margin: 0 0 15px 0;
+  color: #333;
+  font-size: 1.1rem;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 5px;
+}
+
+.adjustment-type {
+  font-size: 0.8rem;
+  color: #666;
+  font-style: italic;
+  margin-left: 5px;
+}
+
+/* Work Summary */
+.work-summary {
+  margin-bottom: 30px;
+}
+
+.work-summary h3 {
+  margin: 0 0 15px 0;
+  color: #333;
+  font-size: 1.1rem;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 5px;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.summary-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.summary-label {
+  font-weight: 500;
+  color: #333;
+}
+
+.summary-value {
+  font-weight: 600;
+  color: #666;
+}
+
+/* Net Salary */
+.net-salary {
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.net-salary-box {
+  background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+  color: white;
+  padding: 20px;
+  border-radius: 8px;
+  display: inline-block;
+  min-width: 300px;
+}
+
+.net-salary-box h3 {
+  margin: 0 0 10px 0;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.net-amount {
+  font-size: 2rem;
+  font-weight: bold;
+  margin: 0;
+}
+
+/* Footer */
+.payslip-footer {
+  border-top: 2px solid #333;
+  padding-top: 20px;
+}
+
+.footer-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.status-info p {
+  margin: 5px 0;
+  color: #333;
+}
+
+.signature-section {
+  display: flex;
+  gap: 50px;
+}
+
+.signature {
+  text-align: center;
+  min-width: 150px;
+}
+
+.signature p {
+  margin: 5px 0;
+  color: #333;
+  font-size: 0.9rem;
+}
+
+.signature-line {
+  height: 50px;
+  border-bottom: 1px solid #333;
+  margin: 10px 0;
+}
+
+.footer-note {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.footer-note p {
+  margin: 5px 0;
+  color: #666;
+  font-size: 0.8rem;
+}
+
+/* Buttons */
+.btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+  text-decoration: none;
+  display: inline-block;
+  text-align: center;
+  transition: all 0.2s ease;
+}
+
+.btn-primary {
+  background: #007bff;
+  color: white;
+}
+
+.btn-primary:hover {
+  background: #0056b3;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+/* Loading and Error States */
+.loading, .error {
+  text-align: center;
+  padding: 40px;
+  font-size: 1.1rem;
+}
+
+.loading {
+  color: #666;
+}
+
+.error {
+  color: #dc3545;
+  background: #f8d7da;
+  border: 1px solid #f5c6cb;
+  border-radius: 4px;
+}
+
+/* Print Styles */
+@media print {
+  .payslip-viewer {
+    background: white;
+    padding: 0;
+  }
+  
+  .no-print {
+    display: none !important;
+  }
+  
+  .payslip {
+    box-shadow: none;
+    border-radius: 0;
+    padding: 20px;
+  }
+  
+  .payslip-header {
+    page-break-inside: avoid;
+  }
+  
+  .employee-info {
+    page-break-inside: avoid;
+  }
+  
+  .net-salary {
+    page-break-inside: avoid;
+  }
+  
+  .payslip-footer {
+    page-break-inside: avoid;
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .payslip-viewer {
+    padding: 10px;
+  }
+  
+  .payslip {
+    padding: 20px;
+  }
+  
+  .payslip-header {
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .payslip-title {
+    text-align: left;
+  }
+  
+  .employee-info {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .salary-breakdown {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .summary-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .footer-info {
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .signature-section {
+    flex-direction: column;
+    gap: 30px;
+  }
+  
+  .net-salary-box {
+    min-width: auto;
+    width: 100%;
+  }
+}

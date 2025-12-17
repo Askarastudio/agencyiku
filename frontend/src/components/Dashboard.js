@@ -79,21 +79,38 @@ const Dashboard = () => {
                 <h4>Contract Management</h4>
                 <p>Manage electronic contracts with talents</p>
               </Link>
-              <div className="feature-card disabled">
+              <Link to="/finance" className="feature-card">
                 <h4>Financial Management</h4>
                 <p>Handle cash, bank, and financial transactions</p>
-                <span className="coming-soon">Coming Soon</span>
-              </div>
-              <div className="feature-card disabled">
+              </Link>
+              <Link to="/payroll" className="feature-card">
                 <h4>Payroll System</h4>
                 <p>Calculate and process talent salaries</p>
-                <span className="coming-soon">Coming Soon</span>
-              </div>
-              <div className="feature-card disabled">
-                <h4>Revenue Tracking</h4>
-                <p>Track diamond gifts and affiliate income</p>
-                <span className="coming-soon">Coming Soon</span>
-              </div>
+              </Link>
+              <Link to="/shu" className="feature-card">
+                <h4>SHU Management</h4>
+                <p>Manage profit sharing (Sisa Hasil Usaha)</p>
+              </Link>
+              <Link to="/diamond-tracker" className="feature-card">
+                <h4>Diamond Tracker</h4>
+                <p>Record and track diamond gifts from live streams</p>
+              </Link>
+              <Link to="/affiliate-manager" className="feature-card">
+                <h4>Affiliate Manager</h4>
+                <p>Manage products and track affiliate sales</p>
+              </Link>
+              <Link to="/revenue-report" className="feature-card">
+                <h4>Revenue Reports</h4>
+                <p>Comprehensive revenue analytics and insights</p>
+              </Link>
+              <Link to="/analytics" className="feature-card">
+                <h4>Performance Analytics</h4>
+                <p>Talent rankings, performance insights, and comparisons</p>
+              </Link>
+              <Link to="/reports" className="feature-card">
+                <h4>Report Dashboard</h4>
+                <p>Comprehensive reporting system for all modules</p>
+              </Link>
             </div>
           </div>
         </div>
